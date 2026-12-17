@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cherian Biju | AI/ML Developer</title>
+  <style>
+    :root { color-scheme:dark; --bg:#181818; --panel:#161616; --line:#2f2f2f; --text:#ececec; --muted:#939393; --blue:#8ab4f8; --back:#45699b; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:26px 18px 42px; background:var(--bg); color:var(--text); font-family:Arial,Helvetica,sans-serif; }
+    main { width:min(100%,900px); margin:auto; }
+    img { max-width:100%; }
+    .hero { display:block; width:100%; height:auto; margin:4px auto 18px; }
+    .section-title { display:flex; align-items:center; gap:14px; margin:20px 0 12px; font:700 22px/1.2 Consolas,Menlo,monospace; letter-spacing:2px; }
+    .section-title::before { content:""; width:4px; height:24px; border-radius:1px; background:var(--blue); }
+    .section-title::after { content:""; flex:1; height:1px; background:var(--line); }
+    .about { margin:0 0 14px; padding-left:18px; color:#d7d7d7; font:15px/1.8 Consolas,Menlo,monospace; }
+    .about strong { color:#fff; }
+    .columns { display:grid; grid-template-columns:1fr; gap:20px; margin:16px 0 28px; }
+    .subhead { margin:8px 0 14px; color:var(--muted); font:700 16px/1.3 Consolas,Menlo,monospace; letter-spacing:1.5px; }
+    .skills { display:grid; grid-template-columns:repeat(9,minmax(0,1fr)); gap:12px 10px; }
+    .skill { --hue:210; position:relative; display:grid; place-items:center; aspect-ratio:1; min-width:0; outline:none; }
+    .skill:nth-child(1) { --hue:207; }
+    .skill:nth-child(2) { --hue:205; }
+    .skill:nth-child(3) { --hue:205; }
+    .skill:nth-child(4) { --hue:14; }
+    .skill:nth-child(5) { --hue:14; }
+    .skill:nth-child(6) { --hue:34; }
+    .skill:nth-child(7) { --hue:278; }
+    .skill:nth-child(8) { --hue:157; }
+    .skill:nth-child(9) { --hue:216; }
+    .skill:nth-child(10) { --hue:42; }
+    .skill:nth-child(11) { --hue:153; }
+    .skill:nth-child(12) { --hue:198; }
+    .skill:nth-child(13) { --hue:162; }
+    .skill:nth-child(14) { --hue:202; }
+    .skill:nth-child(15) { --hue:0; }
+    .skill:nth-child(16) { --hue:15; }
+    .back,.face { position:absolute; width:48px; height:48px; border-radius:30%; }
+    .back { background:hsl(var(--hue) 72% 34%); transform:translate(6px,-6px) rotate(-6deg); }
+    .face { z-index:1; display:grid; place-items:center; color:#fff; background:linear-gradient(to bottom,hsl(var(--hue) 72% 60% / .82),hsl(var(--hue) 72% 45% / .96)); border:1px solid rgba(255,255,255,.25); box-shadow:inset 0 1px 0 rgba(255,255,255,.3); backdrop-filter:blur(6px); transition:transform .18s ease; }
+    .mark { position:relative; z-index:2; display:block; width:27px; height:27px; overflow:hidden; }
+    .mark img { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:contain; filter:brightness(0) invert(1); }
+    .skill:nth-child(3) .mark img,.skill:nth-child(4) .mark img { filter:none; }
+    .skill:nth-child(15) .back { background:#505050; }
+    .skill:nth-child(15) .face { background:linear-gradient(to bottom,rgba(140,140,140,.70),rgba(82,82,82,.90)); }
+
+    .tip { position:absolute; z-index:3; left:50%; bottom:calc(100% - 3px); transform:translate(-50%,4px); padding:6px 9px; border:1px solid #3b3b3b; border-radius:5px; background:#161616; color:#fff; font:12px/1.2 Arial,sans-serif; white-space:nowrap; opacity:0; visibility:hidden; transition:opacity .15s ease,transform .15s ease; pointer-events:none; }
+    .skill:hover .face,.skill:focus-visible .face { transform:translate(-2px,-2px); }
+    .skill:hover .tip,.skill:focus-visible .tip { opacity:1; visibility:visible; transform:translate(-50%,0); }
+    .panel { min-width:0; display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:14px; padding:18px 0 8px; border-top:1px solid var(--line); }
+    .listen-card { display:block; width:min(100%,300px); justify-self:center; transition:opacity .16s ease; }
+    .coffee-card { display:block; width:min(100%,300px); height:auto; margin:0 auto; }
+    .listen-card img { display:block; width:100%; height:auto; }
+    .listen-card:hover,.listen-card:focus-visible { opacity:.92; }
+    .connect { margin-top:8px; }
+    .links { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:10px; padding:4px 0 22px 18px; }
+    .links a { position:relative; display:flex; min-height:76px; align-items:center; justify-content:space-between; gap:8px; padding:11px 12px; overflow:hidden; border:1px solid rgba(255,255,255,.12); border-radius:12px; background:linear-gradient(120deg,var(--social),color-mix(in srgb,var(--social) 62%,#181818)); color:#f4f4f4; text-decoration:none; transition:transform .16s ease,border-color .16s ease; }
+    .links a::before { content:""; position:absolute; width:120px; height:120px; right:34px; top:-70px; border:18px solid rgba(255,255,255,.07); border-radius:50%; pointer-events:none; }
+    .links a:hover { transform:translateY(-2px); border-color:rgba(255,255,255,.38); }
+    .social-copy { position:relative; z-index:1; display:grid; gap:5px; }
+    .social-copy strong { font-size:13px; line-height:1.1; }
+    .social-copy small { color:rgba(255,255,255,.72); font-size:10px; line-height:1.2; }
+    .links img { position:relative; z-index:1; width:28px; height:28px; object-fit:contain; flex:none; }
+    .links .gmail { --social:#c64040; }
+    .links .linkedin { --social:#176b9c; }
+    .links .portfolio { --social:#405b89; }
+    .stats { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:10px; }
+    .stats img { display:block; width:100%; min-height:130px; object-fit:contain; border:1px solid var(--line); background:var(--panel); }
+    @media(max-width:760px) { body { padding:18px 14px 32px; } .columns { gap:18px; } .skills { grid-template-columns:repeat(9,minmax(0,1fr)); gap:10px 5px; } .back,.face { width:48px; height:48px; border-radius:30%; } .mark { transform:none; } .stats { grid-template-columns:1fr; } .stats img { min-height:0; } }
+    @media(max-width:540px) { .panel { grid-template-columns:1fr; } }
+    @media(max-width:460px) { .skills { grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px 8px; } .back,.face { width:48px; height:48px; } .mark { transform:none; } .section-title { font-size:19px; } }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } }
+  </style>
+</head>
+<body>
+<main>
+  <img class="hero" src="assets/cherian-biju-ai-ml-developer.svg" alt="Cherian Biju, AI/ML Developer. Python, RAG, MLOps">
+  <h1 class="section-title">ABOUT ME</h1>
+  <p class="about">
+    &nbsp;&nbsp;&nbsp;Python is where I start.<br>
+    &nbsp;&nbsp;&nbsp;AI is where I experiment.<br>
+    &nbsp;&nbsp;&nbsp;I build with <strong>RAG, LLMs, ML &amp; data</strong>,<br>
+    &nbsp;&nbsp;&nbsp;taking projects from <strong>raw data</strong> to <strong>working apps</strong>.<br>
+    &nbsp;&nbsp;&nbsp;More <strong>building</strong>, fewer buzzwords.<br>
+    &nbsp;&nbsp;&nbsp;And a little <strong>vibe coding</strong> on the side.
+  </p>
+  <h2 class="section-title connect">CONNECT</h2>
+  <nav class="links" aria-label="Connect">
+    <a class="gmail" href="mailto:cherianbiju52@gmail.com"><span class="social-copy"><strong>Stay in Touch</strong><small>Go to Gmail ↗</small></span><img src="assets/social-marks/gmail.svg" alt=""></a>
+    <a class="linkedin" href="https://linkedin.com/in/cherian-biju"><span class="social-copy"><strong>Let’s Connect</strong><small>Go to LinkedIn ↗</small></span><img src="assets/social-marks/linkedin.svg" alt=""></a>
+    <a class="portfolio" href="https://cherianbiju.github.io"><span class="social-copy"><strong>View Portfolio</strong><small>Open my site ↗</small></span><img src="assets/social-marks/portfolio.svg" alt=""></a>
+  </nav>
+  <div class="columns">
+    <section>
+      <h2 class="subhead">▏ TECH STACK</h2>
+      <div class="skills" aria-label="Technical skills">
+        <div class="skill" tabindex="0" aria-label="Python"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/python.svg" alt=""></span></span><span class="tip">Python</span></div>
+        <div class="skill" tabindex="0" aria-label="SQL"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/sql.svg" alt=""></span></span><span class="tip">SQL</span></div>
+        <div class="skill" tabindex="0" aria-label="PostgreSQL"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/postgresql.svg" alt=""></span></span><span class="tip">PostgreSQL</span></div>
+        <div class="skill" tabindex="0" aria-label="SQLAlchemy"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/sqlalchemy.svg" alt=""></span></span><span class="tip">SQLAlchemy</span></div>
+        <div class="skill" tabindex="0" aria-label="PyTorch"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/pytorch.svg" alt=""></span></span><span class="tip">PyTorch</span></div>
+        <div class="skill" tabindex="0" aria-label="TensorFlow"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/tensorflow.svg" alt=""></span></span><span class="tip">TensorFlow</span></div>
+        <div class="skill" tabindex="0" aria-label="Scikit-learn"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/scikit-learn.svg" alt=""></span></span><span class="tip">Scikit-learn</span></div>
+        <div class="skill" tabindex="0" aria-label="Pandas"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/pandas.svg" alt=""></span></span><span class="tip">Pandas</span></div>
+        <div class="skill" tabindex="0" aria-label="NumPy"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/numpy.svg" alt=""></span></span><span class="tip">NumPy</span></div>
+        <div class="skill" tabindex="0" aria-label="Hugging Face"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/hugging-face.svg" alt=""></span></span><span class="tip">Hugging Face</span></div>
+        <div class="skill" tabindex="0" aria-label="LangChain"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/langchain.svg" alt=""></span></span><span class="tip">LangChain</span></div>
+        <div class="skill" tabindex="0" aria-label="LangGraph"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/langgraph.svg" alt=""></span></span><span class="tip">LangGraph</span></div>
+        <div class="skill" tabindex="0" aria-label="FastAPI"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/fastapi.svg" alt=""></span></span><span class="tip">FastAPI</span></div>
+        <div class="skill" tabindex="0" aria-label="Docker"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/docker.svg" alt=""></span></span><span class="tip">Docker</span></div>
+        <div class="skill" tabindex="0" aria-label="AWS"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/aws.svg" alt=""></span></span><span class="tip">AWS</span></div>
+        <div class="skill" tabindex="0" aria-label="Git"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/git.svg" alt=""></span></span><span class="tip">Git</span></div>
+      </div>
+    </section>
+    <aside class="panel">
+      <a class="listen-card" href="https://open.spotify.com/track/4y7O0hMC3IlGnTrORMxj9f"><img src="assets/my-only-vice-by-justice-featuring-the-weeknd-open-in-spotify.svg" alt="My Only Vice by Justice featuring The Weeknd. Open in Spotify"></a>
+      <img class="coffee-card" src="assets/fueled-by-coffee-driven-by-curiosity.svg" alt="Fueled by coffee, driven by curiosity">
+    </aside>
+  </div>
+  <h2 class="section-title">GITHUB ACTIVITY</h2>
+  <div class="stats">
+    <img src="https://github-readme-stats.vercel.app/api?username=cherianbiju&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0e0e0e&amp;title_color=8ab4f8&amp;text_color=bbbbbb&amp;icon_color=8ab4f8&amp;rank_icon=github" alt="GitHub profile statistics for cherianbiju">
+    <img src="https://streak-stats.demolab.com/?user=cherianbiju&amp;hide_border=true&amp;background=0e0e0e&amp;stroke=2f2f2f&amp;ring=8ab4f8&amp;fire=8ab4f8&amp;currStreakNum=ececec&amp;sideNums=ececec&amp;currStreakLabel=8ab4f8&amp;sideLabels=bbbbbb&amp;dates=878787" alt="GitHub contribution streak for cherianbiju">
+  </div>
+</main>
+</body>
+</html>

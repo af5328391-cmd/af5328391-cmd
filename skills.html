@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Stack | Cherian Biju</title>
+  <style>
+    :root { color-scheme: dark; --bg:#181818; --tile:#8ab4f8; --back:#45699b; --ink:#ececec; --gap:14px; --size:72px; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; padding:42px 24px; background:var(--bg); color:var(--ink); font-family:Consolas,Menlo,monospace; }
+    main { width:min(100%, 900px); margin:auto; }
+    h1 { display:flex; align-items:center; gap:14px; margin:0 0 26px; font-size:22px; letter-spacing:2px; }
+    h1::before { content:""; width:4px; height:24px; border-radius:1px; background:var(--tile); }
+    h1::after { content:""; height:1px; flex:1; background:#2f2f2f; }
+    .skills { display:grid; grid-template-columns:repeat(9,minmax(0,1fr)); gap:var(--gap); }
+    .skill { --hue:210; position:relative; display:grid; place-items:center; aspect-ratio:1; min-width:0; text-decoration:none; outline:none; }
+    .skill:nth-child(1) { --hue:207; }
+    .skill:nth-child(2) { --hue:205; }
+    .skill:nth-child(3) { --hue:205; }
+    .skill:nth-child(4) { --hue:14; }
+    .skill:nth-child(5) { --hue:14; }
+    .skill:nth-child(6) { --hue:34; }
+    .skill:nth-child(7) { --hue:278; }
+    .skill:nth-child(8) { --hue:157; }
+    .skill:nth-child(9) { --hue:216; }
+    .skill:nth-child(10) { --hue:42; }
+    .skill:nth-child(11) { --hue:153; }
+    .skill:nth-child(12) { --hue:198; }
+    .skill:nth-child(13) { --hue:162; }
+    .skill:nth-child(14) { --hue:202; }
+    .skill:nth-child(15) { --hue:0; }
+    .skill:nth-child(16) { --hue:15; }
+    .back,.face { position:absolute; width:48px; height:48px; border-radius:30%; }
+    .back { background:hsl(var(--hue) 72% 34%); transform:translate(6px,-6px) rotate(-6deg); }
+    .face { z-index:1; display:grid; place-items:center; color:#fff; background:linear-gradient(to bottom,hsl(var(--hue) 72% 60% / .82),hsl(var(--hue) 72% 45% / .96)); border:1px solid rgba(255,255,255,.25); box-shadow:inset 0 1px 0 rgba(255,255,255,.3); backdrop-filter:blur(6px); transition:transform .18s ease; }
+    .mark { position:relative; z-index:2; width:27px; height:27px; overflow:hidden; display:block; }
+    .mark img { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:contain; filter:brightness(0) invert(1); }
+    .skill:nth-child(3) .mark img,.skill:nth-child(4) .mark img { filter:none; }
+    .skill:nth-child(15) .back { background:#505050; }
+    .skill:nth-child(15) .face { background:linear-gradient(to bottom,rgba(140,140,140,.70),rgba(82,82,82,.90)); }
+
+    .tip { position:absolute; z-index:3; left:50%; bottom:calc(100% - 2px); transform:translate(-50%, 4px); padding:6px 9px; border:1px solid #3b3b3b; border-radius:5px; background:#161616; color:#fff; font:12px/1.2 Arial,sans-serif; white-space:nowrap; opacity:0; visibility:hidden; transition:opacity .15s ease, transform .15s ease; pointer-events:none; }
+    .skill:hover .face, .skill:focus-visible .face { transform:translate(-2px,-2px); }
+    .skill:hover .tip, .skill:focus-visible .tip { opacity:1; visibility:visible; transform:translate(-50%,0); }
+    .skill:focus-visible .face { outline:2px solid #fff; outline-offset:3px; }
+    @media (max-width:760px) { :root { --gap:12px; } .skills { grid-template-columns:repeat(6,minmax(0,1fr)); } }
+    @media (max-width:480px) { body { padding:30px 18px; } :root { --gap:10px; } .skills { grid-template-columns:repeat(4,minmax(0,1fr)); } .back,.face { border-radius:30%; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TECH STACK</h1>
+    <section class="skills" aria-label="Technical skills">
+      <a class="skill" href="#" aria-label="Python"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/python.svg" alt=""></span></span><span class="tip">Python</span></a>
+      <a class="skill" href="#" aria-label="SQL"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/sql.svg" alt=""></span></span><span class="tip">SQL</span></a>
+      <a class="skill" href="#" aria-label="PostgreSQL"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/postgresql.svg" alt=""></span></span><span class="tip">PostgreSQL</span></a>
+      <a class="skill" href="#" aria-label="SQLAlchemy"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/sqlalchemy.svg" alt=""></span></span><span class="tip">SQLAlchemy</span></a>
+      <a class="skill" href="#" aria-label="PyTorch"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/pytorch.svg" alt=""></span></span><span class="tip">PyTorch</span></a>
+      <a class="skill" href="#" aria-label="TensorFlow"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/tensorflow.svg" alt=""></span></span><span class="tip">TensorFlow</span></a>
+      <a class="skill" href="#" aria-label="Scikit-learn"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/scikit-learn.svg" alt=""></span></span><span class="tip">Scikit-learn</span></a>
+      <a class="skill" href="#" aria-label="Pandas"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/pandas.svg" alt=""></span></span><span class="tip">Pandas</span></a>
+      <a class="skill" href="#" aria-label="NumPy"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/numpy.svg" alt=""></span></span><span class="tip">NumPy</span></a>
+      <a class="skill" href="#" aria-label="Hugging Face"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/hugging-face.svg" alt=""></span></span><span class="tip">Hugging Face</span></a>
+      <a class="skill" href="#" aria-label="LangChain"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/langchain.svg" alt=""></span></span><span class="tip">LangChain</span></a>
+      <a class="skill" href="#" aria-label="LangGraph"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/langgraph.svg" alt=""></span></span><span class="tip">LangGraph</span></a>
+      <a class="skill" href="#" aria-label="FastAPI"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/fastapi.svg" alt=""></span></span><span class="tip">FastAPI</span></a>
+      <a class="skill" href="#" aria-label="Docker"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/docker.svg" alt=""></span></span><span class="tip">Docker</span></a>
+      <a class="skill" href="#" aria-label="AWS"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/aws.svg" alt=""></span></span><span class="tip">AWS</span></a>
+      <a class="skill" href="#" aria-label="Git"><span class="back"></span><span class="face"><span class="mark"><img src="assets/skill-marks/git.svg" alt=""></span></span><span class="tip">Git</span></a>
+    </section>
+  </main>
+</body>
+</html>

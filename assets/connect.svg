@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 50" width="900" height="50" role="img" aria-label="CONNECT">
+  <rect width="900" height="50" fill="#0e0e0e"/>
+  <rect x="12" y="13" width="4" height="24" rx="1" fill="#8AB4F8"/>
+  <text x="30" y="32" font-family="Consolas,Menlo,monospace" font-size="25" fill="#ececec" font-weight="700" letter-spacing="2">CONNECT</text>
+  <path d="M145 25H884" stroke="#2f2f2f"/>
+</svg>
